@@ -1,0 +1,19 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "name": "Home",
+      "description": "Página principal"
+    },
+    {
+      "path": "/game",
+      "name": "Game",
+      "description": "Página del juego Pacman"
+    },
+    {
+      "path": "/about",
+      "name": "About",
+      "description": "Acerca del proyecto"
+    }
+  ]
+}
